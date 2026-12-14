@@ -1,0 +1,46 @@
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 28px 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.toggle input {
+  width: auto;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+.danger {
+  border-color: var(--error);
+  color: var(--error);
+}
+
+.saved {
+  color: var(--accent);
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.saved-on {
+  opacity: 1;
+}

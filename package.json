@@ -1,0 +1,37 @@
+{
+  "name": "chess-coach",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A Chrome extension that coaches you while you play chess on Lichess and Chess.com.",
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/copy-stockfish.mjs",
+    "dev": "vite",
+    "prewatch": "node scripts/copy-stockfish.mjs",
+    "watch": "vite build --watch --mode development",
+    "prebuild": "node scripts/copy-stockfish.mjs",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "react": "^19.3.1",
+    "react-chessboard": "^5.12.4",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^3.0.0",
+    "@types/chrome": "^0.3.10",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "happy-dom": "^21.0.4",
+    "stockfish": "^19.0.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
